@@ -1,0 +1,23 @@
+{
+  "name": "comment-moderation",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Automating content moderation for comments",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "github-personal:jsreeChalla/comment-moderation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.41.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "openai": "^6.22.0"
+  }
+}

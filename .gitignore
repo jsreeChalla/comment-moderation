@@ -164,6 +164,9 @@ data/*.csv
 # Pyre type checker
 .pyre/
 
+node_modules/*
+.env
+
 # pytype static type analyzer
 .pytype/
 
